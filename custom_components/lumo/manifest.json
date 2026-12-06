@@ -1,0 +1,24 @@
+{
+  "domain": "lumo",
+  "name": "Lumo",
+  "after_dependencies": [
+    "sun"
+  ],
+  "codeowners": [
+    "@kekkie"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "mqtt",
+    "http",
+    "frontend",
+    "panel_custom"
+  ],
+  "documentation": "https://github.com/kekkie/lumo",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/kekkie/lumo/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

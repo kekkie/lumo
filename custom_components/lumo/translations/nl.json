@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Lumo verbinden met Zigbee2MQTT",
+        "description": "Lumo praat met Zigbee2MQTT via de MQTT-integratie van Home Assistant. Het basisonderwerp is `zigbee2mqtt`, tenzij je dat in de instellingen van Zigbee2MQTT hebt aangepast.",
+        "data": {
+          "base_topic": "Basisonderwerp van Zigbee2MQTT"
+        }
+      }
+    },
+    "error": {
+      "no_bridge": "Geen Zigbee2MQTT gevonden op dit onderwerp. Controleer of Zigbee2MQTT draait en of het basisonderwerp klopt.",
+      "mqtt_unavailable": "De MQTT-integratie is niet verbonden. Stel eerst MQTT in."
+    },
+    "abort": {
+      "single_instance_allowed": "Lumo is al ingesteld."
+    }
+  }
+}
